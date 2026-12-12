@@ -1,4 +1,4 @@
-# Hi there, I'm Hazem Mohamed 👋 🤖
+# Hi there, I'm Hazem Mohamed 👋 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hazem-m-sadawy-558299362">
